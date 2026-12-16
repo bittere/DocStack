@@ -4,6 +4,7 @@ import RepositoryCard from "../components/RepositoryCard";
 
 const repositories = [
   {
+    id: "workshop",
     name: "Workshop",
     description: "Workshop materials and project files.",
     fileCount: 12,
@@ -51,6 +52,7 @@ export default function HomePage() {
           {filteredRepositories.map((repo) => (
             <RepositoryCard
               key={repo.name}
+              id={repo.id}
               name={repo.name}
               description={repo.description}
               fileCount={repo.fileCount}
